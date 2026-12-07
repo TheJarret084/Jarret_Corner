@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Funkier-Pacher!</title>
+  <link rel="icon" href="../../src/Iconos/FP.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="./styles/Funkier-Pacher!.css">
+</head>
+
+<body>
+  <header class="header">
+    <p class="eyebrow">Jarret Labs Tools</p>
+    <h1 class="title-glow"><i class="fa-solid fa-bolt-lightning"></i> Funkier-Pacher!</h1>
+    <p class="subtitle">Convierte sprites de FNF en cintas listas para FMM.</p>
+    <nav id="nav-bar" aria-label="Navegación principal">
+      <a href="../../index.html" class="nav-link"><i class="fa fa-home"></i> Menú Principal</a>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <div class="mobile-wrapper">
+      <div class="funky-tool-container">
+        <section class="funky-panel" aria-labelledby="tool-title">
+          <div class="panel-header">
+            <h2 id="tool-title"><i class="fas fa-tools"></i> Herramienta</h2>
+          </div>
+          <div class="method-buttons tool-mode-buttons" role="tablist" aria-label="Herramienta">
+            <button id="tool-spritesheet-btn" class="method-button active" type="button">
+              <i class="fas fa-image"></i> Spritesheet
+            </button>
+            <button id="method-godot-btn" class="method-button" type="button">
+              <i class="fas fa-cubes"></i> Godot Descompacter
+            </button>
+          </div>
+        </section>
+
+        <section class="funky-panel" id="spritesheet-tool" aria-labelledby="entry-method-title">
+          <div class="panel-header">
+            <h2 id="entry-method-title"><i class="fas fa-upload"></i> Modo Spritesheet</h2>
+          </div>
+          <div class="input-method-selection">
+            <div class="method-buttons" role="tablist" aria-label="Método de entrada">
+              <button id="method-zip-btn" class="method-button active" type="button">
+                <i class="fas fa-file-zipper"></i> ZIP de frames
+              </button>
+              <button id="method-pngxml-btn" class="method-button" type="button">
+                <i class="fas fa-image"></i> Spritesheet + Data
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="funky-panel" id="zip-upload-panel" aria-labelledby="zip-title">
+          <div class="panel-header">
+            <h2 id="zip-title"><i class="fas fa-file-zipper"></i> Subir ZIP</h2>
+          </div>
+
+          <div class="drop-zone" id="zip-drop-zone">
+            <p>Arrastra tu ZIP aquí o selecciónalo manualmente.</p>
+            <input type="file" id="zip-input" accept=".zip" hidden>
+            <button class="select-file-button" id="zip-btn" type="button">
+              <i class="fas fa-file-upload"></i> Seleccionar ZIP
+            </button>
+          </div>
+
+          <button id="generate-btn-zip" class="generate-button" type="button" disabled>
+            <i class="fa-solid fa-gears"></i> Generar
+          </button>
+
+          <p id="status-text-zip" class="status-text">Selecciona un archivo ZIP para continuar.</p>
+        </section>
+
+        <section class="funky-panel" id="pngxml-upload-panel" style="display: none;" aria-labelledby="atlas-title">
+          <div class="panel-header">
+            <h2 id="atlas-title"><i class="fas fa-image"></i> Subir Spritesheet y Atlas</h2>
+          </div>
+
+          <div class="dual-upload-container">
+            <div class="upload-section">
+              <div class="drop-zone" id="png-drop-zone">
+                <p><i class="fas fa-image"></i></p>
+                <p>Spritesheet (PNG/WEBP)</p>
+                <input type="file" id="image-input" accept="*/*" hidden>
+                <button class="select-file-button" id="image-btn" type="button">
+                  <i class="fas fa-file-upload"></i> Seleccionar Imagen
+                </button>
+              </div>
+            </div>
+
+            <div class="upload-section">
+              <div class="drop-zone" id="xml-drop-zone">
+                <p><i class="fas fa-code"></i></p>
+                <p>Atlas Data (XML / JSON)</p>
+                <input type="file" id="xml-input" accept=".xml,.json,.plist,.atlas,.txt,.fnt" hidden>
+                <button class="select-file-button" id="xml-btn" type="button">
+                  <i class="fas fa-file-upload"></i> Seleccionar Data
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <button id="generate-btn-pngxml" class="generate-button" type="button" disabled>
+            <i class="fa-solid fa-gears"></i> Generar
+          </button>
+
+          <p id="status-text-pngxml" class="status-text">Selecciona PNG y archivo de datos para continuar.</p>
+        </section>
+
+        <section class="funky-panel" id="godot-upload-panel" style="display: none;" aria-labelledby="godot-title">
+          <div class="panel-header">
+            <h2 id="godot-title"><i class="fas fa-cubes"></i> Subir Spritesheet y SpriteFrames de Godot</h2>
+          </div>
+
+          <div class="method-buttons godot-mode-buttons" role="tablist" aria-label="Modo de entrada de Godot">
+            <button id="godot-mode-single" class="method-button active" type="button">
+              <i class="fas fa-image"></i> PNG + .tres/.res
+            </button>
+            <button id="godot-mode-zip" class="method-button" type="button">
+              <i class="fas fa-file-zipper"></i> ZIP completo
+            </button>
+          </div>
+
+          <div id="godot-single-inputs" class="dual-upload-container">
+            <div class="upload-section">
+              <div class="drop-zone" id="godot-png-drop-zone">
+                <p><i class="fas fa-image"></i></p>
+                <p>Spritesheet (PNG/WEBP)</p>
+                <input type="file" id="godot-image-input" accept="*/*" hidden>
+                <button class="select-file-button" id="godot-image-btn" type="button">
+                  <i class="fas fa-file-upload"></i> Seleccionar Imagen
+                </button>
+              </div>
+            </div>
+
+            <div class="upload-section">
+              <div class="drop-zone" id="godot-tres-drop-zone">
+                <p><i class="fas fa-code"></i></p>
+                <p>SpriteFrames (.tres / .res)</p>
+                <input type="file" id="godot-tres-input" accept=".tres,.res" hidden>
+                <button class="select-file-button" id="godot-tres-btn" type="button">
+                  <i class="fas fa-file-upload"></i> Seleccionar .tres/.res
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="godot-zip-inputs" class="dual-upload-container" style="display:none;">
+            <div class="upload-section">
+              <div class="drop-zone" id="godot-zip-drop-zone">
+                <p><i class="fas fa-file-zipper"></i></p>
+                <p>ZIP con el .tres/.res y todos los PNG que usa (para casos con varias imágenes, ej. cutscenes)</p>
+                <input type="file" id="godot-zip-input" accept=".zip" hidden>
+                <button class="select-file-button" id="godot-zip-btn" type="button">
+                  <i class="fas fa-file-upload"></i> Seleccionar ZIP
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <button id="generate-btn-godot" class="generate-button" type="button" disabled>
+            <i class="fa-solid fa-gears"></i> Generar
+          </button>
+
+          <p id="status-text-godot" class="status-text">Selecciona el PNG y el .tres/.res de Godot.</p>
+        </section>
+
+        <section class="funky-panel settings-panel" aria-labelledby="settings-title">
+          <div class="panel-header">
+            <h2 id="settings-title"><i class="fas fa-sliders-h"></i> Configuración</h2>
+          </div>
+
+          <label class="form-check" for="remove-duplicates">
+            <input class="form-check-input" type="checkbox" id="remove-duplicates">
+            <span class="form-check-label">Quitar frames duplicados</span>
+          </label>
+
+          <div class="config-option" id="scale-config">
+            <label for="scale-range">Resolución de salida</label>
+            <input type="range" id="scale-range" min="0.5" max="1" step="0.1" value="1">
+            <div class="config-meta">
+              <span id="scale-value">100%</span>
+              <span id="scale-warning" class="scale-warning" style="display:none;">Puede verse borroso.</span>
+            </div>
+          </div>
+
+          <p id="status-text" class="status-text">Listo para generar.</p>
+        </section>
+
+        <section class="funky-panel result-panel" id="result-panel" style="display:none;" aria-labelledby="result-title">
+          <div class="panel-header">
+            <h2 id="result-title"><i class="fas fa-image"></i> Resultado</h2>
+          </div>
+
+          <div id="download-controls" class="result-download-controls" aria-live="polite"></div>
+
+          <div id="progress-wrapper" class="progress-wrapper" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" style="display:none;">
+            <div class="progress-track">
+              <div id="progress-fill" class="progress-fill"></div>
+            </div>
+            <span id="progress-pct" class="progress-pct">0%</span>
+          </div>
+
+          <div class="result-content"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Jarret Labs. Basado en <strong>FunkinToFunky!</strong></p>
+    <p>Esta página no está asociada con King GC ni su juego.</p>
+    <div class="contact">
+      <span>¿Problemas? Discord:</span>
+      <a href="https://discord.com/users/thejarret084" target="_blank" rel="noopener noreferrer" class="discord-link"
+        aria-label="Discord de contacto">
+        <i class="fab fa-discord"></i>
+      </a>
+    </div>
+    <a href="./tools/godot-to-sparrow.html" target="_blank" rel="noopener noreferrer" class="quick-tool-link"
+      title="Solo convierte el .tres a XML Sparrow, sin recortar ni armar cintas">
+      <i class="fas fa-file-export"></i> Godot .tres → XML rápido
+    </a>
+  </footer>
+<!-- las 69 dependencias del dolor -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/fzstd@0.1.1/umd/index.min.js" defer></script>
+  <script src="./js/modules/upng.js" defer></script>
+  <script src="./js/modules/core.js" defer></script>
+  <script src="./js/modules/rust-backend.js" defer></script>
+  <script src="./js/modules/app.js" defer></script>
+  <script src="./js/modules/godot-res.js" defer></script>
+  <script src="./js/modules/godot-input.js" defer></script>
+  <script src="./js/modules/tool-mode.js" defer></script>
+  <script src="./js/Funkier-Pacher!.js" defer></script>
+</body>
+
+</html>

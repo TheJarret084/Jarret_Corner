@@ -1,0 +1,125 @@
+{
+  "data": {
+    "nav": [
+      {
+        "tipo": "dropdown",
+        "titulo": "Más",
+        "opciones": [
+          {
+            "texto": "Youtube",
+            "url": "https://www.youtube.com/@TheJarret084"
+          },
+          {
+            "texto": "Funky Maker",
+            "url": "https://funkymaker.kingamescreator.com/_app/@TheJarret084"
+          },
+          {
+            "texto": "Mi Server de Discord",
+            "url": "https://discord.gg/wVteHjZ52t"
+          },
+          {
+            "texto": "Server de Cubick",
+            "url": "https://discord.gg/m78Uz6C5sp"
+          },
+          {
+            "texto": "Github",
+            "url": "https://github.com/TheJarret084"
+          },
+          {
+            "texto": "Tiktok",
+            "url": "https://www.tiktok.com/@thejarret08?_r=1&_t=ZS-91LxoGuLd2N"
+          }
+        ]
+      }
+    ]
+  },
+  "contenido": "Mis amigos",
+  "fichas": [
+    {
+      "titulo": "Foxy",
+      "descripcion": "Mi mejor amigo.",
+      "imagen": "Images/icon-foxy.png",
+      "link": "https://discord.gg/v3ur6PesvA"
+    },
+    {
+      "titulo": "Carosbrine",
+      "descripcion": "Al principio si era medio random, pero es un buen amigo",
+      "imagen": "Images/caros.webp",
+      "link": "https://www.youtube.com/@Carosbrine"
+    },
+    {
+      "titulo": "Edwin",
+      "descripcion": "Es el unico que conosco que programe bien.",
+      "imagen": "Images/avatar-edwin.png",
+      "link": "https://edwinrccdev.github.io/"
+    },
+    {
+      "titulo": "5554Alan",
+      "descripcion": "Cuenta la leyenda que alan se estaba masturban cuando se le callo la pollas de tanto jalarsela, entonces muy enojado dijo que si el no tenia pollas, nadie tendria y empezo a arrancar pollas a mordiscos a lo loco.",
+      "imagen": "Images/avatar-alan.png",
+      "link": "https://youtu.be/xvFZjo5PgG0?si=WQCtdqtt3TKPr06B"
+    },
+    {
+      "titulo": "Rushplay",
+      "descripcion": "Compañero del colegio, vende pan.",
+      "imagen": "Images/Avatar-ELCOMEDORDEPAN.png",
+      "link": "https://youtu.be/071vdE5dRRY?si=IVKpH-wb7B-GLoTS"
+    },
+    {
+      "titulo": "Error MANCO, Alias ¨Gordo¨",
+      "descripcion": "El gordo en mi grupo de amigos, (tranquilamente me puede matar de dos golpes) Palabras de el: veanse Jojos, es Meta.",
+      "imagen": "Images/Avatar-ERRORMANCO.png",
+      "link": "https://youtu.be/AgzVliP-96Y?si=6cnVZ7OwRbhWo-C9"
+    },
+    {
+      "titulo": "LoquendoPro",
+      "descripcion": "El inteligente del grupo, sabe mucho, pero se equivoca como ser humano, palabras de el: Jojos es mejor que jojos.",
+      "imagen": "Images/Avatar-LoquendoPro.png",
+      "link": "https://www.youtube.com/@loquendepro"
+    },
+    {
+      "titulo": "YoelPito",
+      "descripcion": "El que nos condena a la locura a todos, no le rebicen el celular porfavor, lo peor es que el puto me dira gracias por el link que lleva esto.",
+      "imagen": "Images/Avatar-Pito.png",
+      "link": "https://youtu.be/xvFZjo5PgG0?si=WQCtdqtt3TKPr06B"
+    },
+    {
+      "titulo": "Thiago",
+      "descripcion": "Super Fan de Shaggy y mas de sus mods en fnf, la verdad un buen amigo.",
+      "imagen": "Images/Thiago.png",
+      "link": "https://funkymaker.kingamescreator.com/_app/@ThiagoCollection"
+    },
+    {
+      "titulo": "Yrick",
+      "descripcion": "Un buen amigo, no se que decir de el casi no hablo con el pero vive cerca mas que estos otros.",
+      "imagen": "Images/Yrick.png",
+      "link": "https://funkymaker.kingamescreator.com/_app/@Yrik"
+    },
+    {
+      "titulo": "Cubick",
+      "descripcion": "Le pone muchas ganas a lo que hace, demaciado diria yo.",
+      "imagen": "Images/bubi.png",
+      "link": "https://funkymaker.kingamescreator.com/_app/@cubick"
+    },
+    {
+      "titulo": "AbelitoGamer",
+      "descripcion": "Mas que amigo, solo lo conosco un poco, y no sabia si agregarlo aqui porque no me llevo muy bien con el pero como le tengo algo qu le puedo decir ´´respeto´´ a el, lo agrego aqui esperando que me perdone la vida por usar su dibujo o quien diablos hiso su avatar aqui-",
+      "imagen": "Images/Abel-4k.png",
+      "link": "http://funkyatlas.abelitogamer.com/"
+    },
+    {
+      "titulo": "Alguien",
+      "descripcion": "Placeholder.",
+      "imagen": "Images/Placeholder-avatar.png",
+      "link": "https://youtu.be/xvFZjo5PgG0?si=WQCtdqtt3TKPr06B"
+    }
+  ],
+  "footer": {
+    "text": "¿No te gusta? No me importa igual... Nota: El material usado aqui no es de mi pertenencia, creditos a sus respectivos creadores",
+    "contact": {
+      "label": "Contáctame en Discord",
+      "url": "https://discord.com/users/thejarret084",
+      "icon": "fab fa-discord"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FMCE · Descargas</title>
+    <meta name="description" content="Descargas de FMCE (Funky Maker: Codename Engine), engine de FNF basado en el formato de Funky Maker.">
+    <meta name="theme-color" content="#3f1d53">
+    <link rel="icon" href="../../src/Iconos/iconPage.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fmce.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="../../">Jarret<span>.</span></a>
+        <a href="../../index.html">← Volver al Corner</a>
+    </header>
+
+    <main class="wrap">
+        <span class="eyebrow">Jarret Labs // Engine</span>
+        <h1>FM<span>CE</span></h1>
+        <p class="lead">Funky Maker!: Codename Engine:FNF hecho en Haxe/HaxeFlixel, basado en el formato de Funky Maker. Aquí están las descargas y los links oficiales.</p>
+
+        <div class="grid">
+            <article class="card main">
+                <h2>Última versión</h2>
+                <p>La release más reciente publicada en GitHub. Lo recomendado si quieres usarlo.</p>
+                <a class="btn" href="https://github.com/TheJarret084/Jarret_Corner/releases/download/0.1/FMCE-Windows-x64.zip" target="_blank" rel="noopener noreferrer">¡Download WINDOWS!</a><!--
+                <a class="btn" href="https://github.com/TheJarret084/FMCE/releases/latest" target="_blank" rel="noopener noreferrer">¡Download MOBILE!</a> -->
+            </article>
+<!--
+            <article class="card">
+                <h2>Código fuente (.zip)</h2>
+                <p>Snapshot de la rama <code>main</code>, siempre lo más nuevo (puede estar roto).</p>
+                <a class="btn" href="https://github.com/TheJarret084/FMCE/archive/refs/heads/main.zip" rel="noopener noreferrer">Bajar ZIP</a>
+            </article>
+-->
+
+            <article class="card">
+                <h2>Todas las releases</h2>
+                <p>Historial completo de versiones, por si necesitas una anterior.</p> <!--
+                <a class="btn" href="https://github.com/TheJarret084/FMCE/releases" target="_blank" rel="noopener noreferrer">Ver releases</a> --> <a class="btn">No existe es beta jejejej</a>
+            </article>
+        </div>
+
+        <h3>Links</h3>
+        <ul class="links">
+            <li><a href="https://github.com/TheJarret084/FMCE" target="_blank" rel="noopener noreferrer">Repositorio (posiblemente no está público)</a></li>
+            <li><a href="https://github.com/TheJarret084/FMCE/issues" target="_blank" rel="noopener noreferrer">Reportar un bug (lo mismo que el anterior)</a></li>
+            <li><a href="https://discord.gg/ABJbjBUr" target="_blank" rel="noopener noreferrer">DM en discord</a></li>
+            <li><a href="https://funkymaker.kingamescreator.com/_app/@TheJarret084" target="_blank" rel="noopener noreferrer">Funky Maker</a></li>
+            <li><a href="https://discord.gg/cMybsCPSun" target="_blank" rel="noopener noreferrer">Discord</a></li>
+            <li><a href="https://github.com/TheJarret084" target="_blank" rel="noopener noreferrer">GitHub de Jarret</a></li>
+        </ul>
+    </main>
+
+    <footer>© Jarret Labs 2026</footer>
+
+    <script>
+        document.getElementById('copy').addEventListener('click', async e => {
+            try {
+                await navigator.clipboard.writeText(document.getElementById('clone').textContent);
+                e.target.textContent = '¡Copiado!';
+            } catch { e.target.textContent = 'Selecciona y copia'; }
+            setTimeout(() => e.target.textContent = 'Copiar', 1800);
+        });
+    </script>
+</body>
+</html>

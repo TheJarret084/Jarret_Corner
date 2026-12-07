@@ -1,0 +1,30 @@
+{
+  "titulo": "Content",
+  "descripcion": "Links a redes mías y otros foros",
+  "items": [
+    {
+      "titulo": "GitHub",
+      "descripcion": "Donde viven mis repos y mis experimentos con código.",
+      "url": "https://github.com/TheJarret084",
+      "texto": "Ver GitHub"
+    },
+    {
+      "titulo": "YouTube",
+      "descripcion": "Mi canal, por si te da curiosidad.",
+      "url": "https://www.youtube.com/@TheJarret084",
+      "texto": "Caer al canal"
+    },
+    {
+      "titulo": "Mis amigos",
+      "descripcion": "La sección de amigos de este rincón.",
+      "url": "projects/friends-zone/Amigos.html",
+      "texto": "Ver amigos"
+    },
+    {
+      "titulo": "Discord Server",
+      "descripcion": "El server de cubick.",
+      "url": "https://discord.gg/5WseCWvCnG",
+      "texto": "Discord"
+    }
+  ]
+}

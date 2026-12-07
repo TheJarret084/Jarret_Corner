@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "charset": "UTF-8",
+    "title": "Jarret-Corner",
+    "viewport": "width=device-width, initial-scale=1",
+    "main": "https://jarretlabs.is-a.dev/Jarret_Corner/"
+  },
+  "data": {
+    "inicio": {
+      "saludo": "Hi, i am",
+      "nombre": "Jarret.",
+      "frase": "Este será el rincón donde encontrarás las mejores herramientas del barrio :D",
+      "etiquetas": ["FNF", "Haxe", "JavaScript"],
+      "entradas": [
+        {
+          "id": "bio",
+          "numero": "01",
+          "icono": "✎",
+          "titulo": "Sobre mí",
+          "descripcion": "How is Jarret."
+        },
+        {
+          "id": "proyectos",
+          "numero": "02",
+          "icono": "⌘",
+          "titulo": "Proyectos",
+          "descripcion": "Herramientas, experimentos y cosas que hago."
+        },
+        {
+          "id": "extras",
+          "numero": "03",
+          "icono": "＋",
+          "titulo": "Extras",
+          "descripcion": "Redes y otros enlaces."
+        },
+        {
+          "id": "logs",
+          "numero": "04",
+          "icono": "↻",
+          "titulo": "Actualizaciones",
+          "descripcion": "Cambios y novedades de la página."
+        }
+      ]
+    },
+    "nav": [
+      {
+        "tipo": "dropdown",
+        "opciones": [
+          {
+            "texto": "Mis Amigos",
+            "url": "https://thejarret084.github.io/Jarret_Corner/projects/friends-zone/Amigos.html"
+          },
+          {
+            "texto": "Youtube",
+            "url": "https://www.youtube.com/@TheJarret084"
+          },
+          {
+            "texto": "Funky Maker",
+            "url": "https://funkymaker.kingamescreator.com/_app/@TheJarret084"
+          },
+          {
+            "texto": "Server de Cubick",
+            "url": "https://discord.gg/m78Uz6C5sp"
+          },
+          {
+            "texto": "Github",
+            "url": "https://github.com/TheJarret084"
+          },
+          {
+            "texto": "Tiktok",
+            "url": "https://www.tiktok.com/@thejarret08?_r=1&_t=ZS-91LxoGuLd2N"
+          },
+          {
+            "texto": "Shaggys?",
+            "url": "https://thejarret084.github.io/Jarret_Corner/projects/shaggys-folder/main.html"
+          }
+        ]
+      }
+    ],
+    "laboratorio": {
+      "contenido": [
+        "Bienvenido al Laboratorio de TheJarret084",
+        "Basura y más, creados la mayoría por IA, por ideas mías"
+      ],
+      "opciones": [
+        {
+          "titulo": "Funkier-pacher!",
+          "descripcion": "Version mejorada, ahora con soporte de rotado nuevo, y mas extenciones.",
+          "destacado": true,
+          "tipo": "boton",
+          "bannerIMG": "",
+          "url": "projects/Funkier-Pacher!--Rework/Funkier-Pacher!.html",
+          "botonTexto": "Funkier-pacher!"
+        },
+        {
+          "titulo": "Spritemap To Funky",
+          "descripcion": "Version mejorada, ofrecida por mi persona, despuea que la version en html de foxy no funcione, lo empeze a trabajar yo... Advertencia: Te redigira al siteo de descargas de la App.",
+          "tipo": "boton",
+          "bannerIMG": "",
+          "url": "https://thejarret084.github.io/Spritemap-to-Funky/",
+          "botonTexto": "Spritemap-To-Funky"
+        },
+        {
+          "titulo": "FMCE",
+          "descripcion": "Engine de FNF basado el formato de Funky Maker (Proximamente con editor)",
+          "destacado": true,
+          "tipo": "boton",
+          "bannerIMG": "",
+          "url": "projects/FMCE/index.html",
+          "botonTexto": "¡Download!"
+        },
+        {
+          "titulo": "FNMM-Descompacter",
+          "descripcion": "Si necesitas desarmar tu niveles con todos los sprites dentro, esto te hecha una mano.",
+          "destacado": true,
+          "tipo": "boton",
+          "bannerIMG": "",
+          "url": "projects/FNMM-Descompacter/FNMM-Descompacter.html",
+          "botonTexto": "Descompacter"
+        },
+        {
+          "titulo": "rotador-mega-super-4000",
+          "descripcion": "",
+          "tipo": "boton",
+          "bannerIMG": "",
+          "url": "projects/rotador-mega-super-4000/rotador-mega-super-4000.html",
+          "botonTexto": "rotador-mega-super-4000"
+        }
+      ]
+    },
+    "beta": {
+      "contenido": [
+        "Aquí encontrarás las cosas que nuncan tendran una funcion, pero existen."
+      ],
+      "opciones": [
+        {
+          "titulo": "Idea Estúpida",
+          "descripcion": "Idea estúpida, de un estúpido",
+          "tipo": "boton",
+          "bannerIMG": "",
+          "url": "projects/Idea_estupida/El_Shader-inador.html",
+          "botonTexto": "Tunea-tu-imagen-inador!"
+        },
+        {
+          "titulo": "VidToSheet",
+          "descripcion": "Convierte videos en cuvierta para SpriteSheet.",
+          "tipo": "boton",
+          "bannerIMG": "",
+          "url": "projects/VidToSheet/VidToSheet.html",
+          "botonTexto": "VidToSheet"
+        },
+        {
+          "titulo": "Funky-Editor",
+          "descripcion": "",
+          "tipo": "boton",
+          "bannerIMG": "",
+          "url": "projects/Funky-Editor/index.html",
+          "botonTexto": "Name-Not-Found-2"
+        },
+        {
+          "titulo": "Proyect",
+          "descripcion": "Mucha pereza hacer 2000 frames iguales en paint.",
+          "tipo": "boton",
+          "bannerIMG": "",
+          "url": "projects/Proyect/proyect.html",
+          "botonTexto": "Name-Not-Found"
+        },
+        {
+          "titulo": "RenownedBySprites",
+          "descripcion": "Me daba pereza renombrar todos los sprites a mano.",
+          "tipo": "boton",
+          "bannerIMG": "",
+          "url": "projects/RenownedBySprites/RenownedBySprites.html",
+          "botonTexto": "RenownedBySprites"
+        }
+      ]
+    }
+  }
+}

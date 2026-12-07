@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jarret Corner</title>
+    <meta name="description" content="Wiki personal de TheJarret084. Proyectos, experimentos y cosas mías.">
+    <meta name="author" content="TheJarret084">
+    <meta name="theme-color" content="#151515">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Jarret Corner">
+    <meta property="og:description" content="Wiki personal de TheJarret084. Proyectos, experimentos y cosas mías.">
+    <meta property="og:image" content="https://thejarret084.github.io/Jarret_Corner/src/bannerV1.png">
+    <meta property="og:url" content="https://thejarret084.github.io/Jarret_Corner/index.html">
+    <meta property="og:type" content="website">
+
+    <link rel="canonical" href="https://thejarret084.github.io/Jarret_Corner/index.html">
+    <link rel="icon" href="src/Iconos/iconPage.ico" type="image/x-icon">
+    <link rel="stylesheet" href="main/Corner.css">
+</head>
+
+<body>
+
+    <!-- Pantalla de carga -->
+    <div id="pantallaCarga">
+        <div class="loader"></div>
+        <p>Cargando...</p>
+    </div>
+
+    <!-- Header -->
+    <header class="topbar">
+        <button class="brand" data-home>Jarret Corner <span>wiki</span></button>
+        <nav id="nav-bar" aria-label="Enlaces externos"></nav>
+    </header>
+
+    <div class="layout">
+
+        <!-- Navegación de la wiki -->
+        <aside class="sidebar" aria-label="Navegación de la wiki">
+            <div class="sidebar-group">
+                <p class="sidebar-title">Mi Rincón</p>
+                <nav class="wiki-nav">
+                    <button data-home aria-current="page">Portada</button>
+                    <button data-section="bio">Sobre mí</button>
+                    <button data-section="extras">Extras</button>
+                    <button data-section="logs">Actualizaciones</button>
+                </nav>
+            </div>
+            <div class="sidebar-group">
+                <p class="sidebar-title">Proyectos</p>
+                <nav class="wiki-nav">
+                    <button data-section="proyectos">Ver proyectos</button>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Contenido principal -->
+        <main class="content">
+
+            <!-- Portada -->
+            <section id="inicio">
+                <div class="hero">
+                    <span class="eyebrow">Mi Rincón · Wiki personal</span>
+                    <h1>Qué onda, soy <span>Jarret.</span></h1>
+                    <p>Mi rinconcito por internet. Una parte para mí, otra para mis proyectos y experimentos, y de paso cualquier vara que se me ocurra.</p>
+                    <div id="hero-tags" class="hero-tags">
+                        <span class="tag">FNF</span>
+                        <span class="tag">Haxe</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">FMCE</span>
+                    </div>
+                </div>
+
+                <section class="home-section">
+                    <div class="section-heading">
+                        <h2>Explora</h2>
+                        <span>El índice de esta wiki</span>
+                    </div>
+                    <div id="entradas" class="entries">
+                        <button class="entry" data-section="bio">
+                            <span class="entry-number">01</span>
+                            <span class="entry-icon">✎</span>
+                            <strong>Sobre mí</strong>
+                            <small>Quién soy, qué me gusta y qué ando haciendo.</small>
+                        </button>
+                        <button class="entry" data-section="proyectos">
+                            <span class="entry-number">02</span>
+                            <span class="entry-icon">⌘</span>
+                            <strong>Proyectos</strong>
+                            <small>Herramientas, experimentos y cosas que hago.</small>
+                        </button>
+                        <button class="entry" data-section="extras">
+                            <span class="entry-number">03</span>
+                            <span class="entry-icon">＋</span>
+                            <strong>Extras</strong>
+                            <small>Redes y otros enlaces.</small>
+                        </button>
+                        <button class="entry" data-section="logs">
+                            <span class="entry-number">04</span>
+                            <span class="entry-icon">↻</span>
+                            <strong>Actualizaciones</strong>
+                            <small>Cambios y novedades de la página.</small>
+                        </button>
+                    </div>
+                </section>
+
+                <section class="home-section" id="destacados-section" hidden>
+                    <div class="section-heading">
+                        <h2>Proyectos destacados</h2>
+                        <button class="link-button" data-section="proyectos">Ver todos →</button>
+                    </div>
+                    <div id="destacados" class="cards"></div>
+                </section>
+
+                <section class="home-section">
+                    <div class="section-heading">
+                        <h2>Sobre esta wiki</h2>
+                        <span>Dos áreas, un solo sitio</span>
+                    </div>
+                    <div class="wiki-note">
+                        <p>Esta página mezcla lo personal con lo que hago, sin separar todo en dos sitios:</p>
+                        <ul>
+                            <li><strong>Mi Rincón:</strong> quién soy, mis enlaces y las actualizaciones.</li>
+                            <li><strong>Proyectos:</strong> herramientas y experimentos, ordenados en Laboratorio y Beta.</li>
+                        </ul>
+                    </div>
+                </section>
+            </section>
+
+            <!-- Vista de secciones -->
+            <section id="vista" class="view" hidden>
+                <button class="back" data-home>← Volver a la portada</button>
+                <div id="vista-contenido"></div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <span>© Jarret Labs 2026 · Wiki de TheJarret084</span>
+        <div class="footer-links">
+            <button class="back" data-section="logs">Actualizaciones</button>
+            <a class="back" href="https://github.com/TheJarret084" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+    </footer>
+
+    <noscript>
+        <style>
+            #pantallaCarga {
+                display: none;
+            }
+        </style>
+        <p class="noscript">Necesitas activar JavaScript para ver el contenido de esta página.</p>
+    </noscript>
+
+    <script src="main/markdown.js" defer></script>
+    <script src="main/CornerHome.js" defer></script>
+</body>
+
+</html>

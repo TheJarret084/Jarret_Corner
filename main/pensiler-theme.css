@@ -1,0 +1,123 @@
+/* Darker Funkier-Pacher inspired pensiler theme */
+:root {
+  --pensiler-950: #180a24;
+  --pensiler-900: #241031;
+  --pensiler-800: #331246;
+  --pensiler-700: #4a1e5f;
+  --pensiler-500: #7a3a8e;
+  --pensiler-300: #9c5db3;
+  --pensiler-200: #d6c5e3;
+  --pensiler-100: #f0e7f6;
+
+  --pensiler-text: #f0e7f6;
+  --pensiler-text-soft: #d6c5e3;
+  --pensiler-text-dark: #160a20;
+
+  --pensiler-surface-1: rgba(240, 231, 246, 0.08);
+  --pensiler-surface-2: rgba(240, 231, 246, 0.14);
+  --pensiler-surface-3: rgba(36, 16, 49, 0.75);
+  --pensiler-line-soft: rgba(240, 231, 246, 0.18);
+  --pensiler-line-strong: rgba(240, 231, 246, 0.32);
+
+  --pensiler-shadow-soft: 0 10px 24px rgba(10, 3, 18, 0.45);
+  --pensiler-shadow-strong: 0 14px 36px rgba(8, 2, 16, 0.65);
+
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+}
+
+html,
+body {
+  color-scheme: dark;
+}
+
+body,
+body.main {
+  background:
+    radial-gradient(800px 420px at 8% -12%, rgba(240, 231, 246, 0.18) 0%, rgba(240, 231, 246, 0) 42%),
+    radial-gradient(900px 520px at 110% -10%, rgba(122, 58, 142, 0.35) 0%, rgba(122, 58, 142, 0) 45%),
+    linear-gradient(180deg, var(--pensiler-950) 0%, var(--pensiler-900) 38%, var(--pensiler-800) 70%, var(--pensiler-700) 100%) !important;
+  color: var(--pensiler-text) !important;
+}
+
+:where(body, body.main)::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(
+    125deg,
+    rgba(240, 231, 246, 0.04) 0%,
+    rgba(240, 231, 246, 0.01) 35%,
+    rgba(36, 16, 49, 0.06) 100%
+  );
+  mix-blend-mode: screen;
+}
+
+:where(.header, header, .site-header, .panel, .container, .card, .funky-panel, .preview-container, .step, .controls, .logs-container, #app, .footer, footer, .site-footer, .mobile-wrapper, .table-wrap, #dropzone, .drop-zone, .log-entry, #log) {
+  background: linear-gradient(155deg, rgba(24, 10, 36, 0.72), rgba(74, 30, 95, 0.55)) !important;
+  border: 1px solid var(--pensiler-line-soft) !important;
+  box-shadow: var(--pensiler-shadow-soft) !important;
+  backdrop-filter: blur(10px);
+}
+
+:where(h1, h2, h3, h4, .title-glow, .site-title, #titulo-seccion, .panel-header, .subtitle, .section-title) {
+  color: var(--pensiler-text) !important;
+  text-shadow: 0 6px 22px rgba(10, 3, 18, 0.6) !important;
+}
+
+:where(a, .nav-link, .boton, .discord-link) {
+  color: var(--pensiler-100) !important;
+}
+
+:where(a:hover, .nav-link:hover, .discord-link:hover) {
+  color: var(--pensiler-200) !important;
+}
+
+:where(button, .btn, .boton, .logs-control-btn, .method-button, .generate-button, .select-file-button, .nav-dropbtn, .carousel-btn) {
+  background: linear-gradient(135deg, #7a3a8e 0%, #4a1e5f 48%, #241031 100%) !important;
+  color: var(--pensiler-100) !important;
+  border: 1px solid rgba(240, 231, 246, 0.38) !important;
+  box-shadow: 0 10px 24px rgba(10, 3, 18, 0.35) !important;
+}
+
+:where(button:hover, .btn:hover, .boton:hover, .logs-control-btn:hover, .method-button:hover, .generate-button:hover, .select-file-button:hover, .nav-dropbtn:hover, .carousel-btn:hover) {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+:where(button:disabled, .btn:disabled, .generate-button:disabled) {
+  background: rgba(36, 16, 49, 0.62) !important;
+  color: rgba(240, 231, 246, 0.6) !important;
+}
+
+:where(input, select, textarea, .status, #status, #status-text, #status-text-zip, #status-text-pngxml, #shaderCode, .code-box) {
+  background: var(--pensiler-surface-1) !important;
+  color: var(--pensiler-text) !important;
+  border: 1px solid var(--pensiler-line-soft) !important;
+}
+
+:where(input::placeholder, textarea::placeholder) {
+  color: rgba(240, 231, 246, 0.7) !important;
+}
+
+:where(input:focus, select:focus, textarea:focus) {
+  outline: none;
+  border-color: var(--pensiler-200) !important;
+  box-shadow: 0 0 0 3px rgba(156, 93, 179, 0.3) !important;
+}
+
+:where(.nav-dropdown-content, .dropdown-content, .logs-controls, .actions-row, .results-top, .code) {
+  background: var(--pensiler-surface-3) !important;
+  border-color: var(--pensiler-line-soft) !important;
+}
+
+:where(progress, #progress, #progressBar) {
+  background: rgba(240, 231, 246, 0.16) !important;
+  border-radius: 999px;
+}
+
+:where(#progress-inner, #loaderBar, .progress, .progress-bar) {
+  background: linear-gradient(90deg, #d6c5e3 0%, #9c5db3 52%, #4a1e5f 100%) !important;
+}

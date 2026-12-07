@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>El Shader-inador</title>
+  <link rel="stylesheet" href="El_Shader-inador.css" />
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+</head>
+<body>
+  <main class="app">
+    <section class="top">
+      <div class="hero">
+        <div>
+          <h1>El Shader-inador</h1>
+          <p>Sube un ZIP con PNGs sueltos, carga un <code>frag.txt</code> con varias configs y exporta otro ZIP ya “horneado” para usar vlo.</p>
+        </div>
+        <div class="status" id="status">Listo.</div>
+      </div>
+
+      <div class="controls">
+        <label class="field">
+          <span>ZIP con frames</span>
+          <input id="zipInput" type="file" accept=".zip,application/zip" />
+        </label>
+
+        <label class="field">
+          <span>frag.txt</span>
+          <input id="cfgInput" type="file" accept=".txt,.frag,text/plain" />
+        </label>
+
+        <label class="field">
+          <span>Salida</span>
+          <input id="outName" type="text" value="processed_frames.zip" />
+        </label>
+
+        <div class="buttons">
+          <button id="loadSample">Cargar ejemplo</button>
+          <button id="exportCfg">Exportar frag.txt</button>
+          <button id="processZip" class="primary">Procesar ZIP</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <aside class="sidebar">
+        <div class="panel">
+          <div class="panel-title">Configs y reglas</div>
+          <textarea id="cfgText" spellcheck="false"></textarea>
+        </div>
+
+        <div class="panel">
+          <div class="panel-title">Frames detectados</div>
+          <select id="frameList" size="12"></select>
+        </div>
+
+        <div class="panel small">
+          <div class="panel-title">Preview</div>
+          <canvas id="preview" width="512" height="512"></canvas>
+        </div>
+      </aside>
+
+      <section class="editor">
+        <div class="panel">
+          <div class="panel-title">Notas rápidas</div>
+          <ul class="notes">
+            <li>Los valores son máximos. El baker genera variación sin pasarse.</li>
+            <li>Usa nombres tipo <code>Idle0000.png</code>, <code>Left0001.png</code>, etc.</li>
+            <li>Las reglas soportan comodines como <code>Idle*</code> o <code>*</code>.</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <div class="panel-title">Salida en consola</div>
+          <pre id="log"></pre>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="files.js"></script>
+</body>
+</html>

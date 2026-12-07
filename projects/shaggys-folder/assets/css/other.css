@@ -1,0 +1,137 @@
+/* =========================
+   HEADER (TOP LEFT COMPACTO)
+========================= */
+
+.header {
+    position: fixed;
+    top: env(safe-area-inset-top, 16px);
+    left: 16px;
+    z-index: 3000;
+
+    background: rgba(125, 80, 100, 0.6);
+    border: 2px solid rgb(160, 160, 160);
+    border-radius: 10px;
+
+    padding: 10px 12px;
+    backdrop-filter: blur(6px);
+
+    font-family: "VCR", monospace;
+
+    user-select: none;
+    touch-action: manipulation;
+}
+
+/* =========================
+   NAV BASE
+========================= */
+
+#nav-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* =========================
+   LINK PRINCIPAL
+========================= */
+
+.nav-link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+
+    padding: 6px 10px;
+    border-radius: 6px;
+
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    transition: background 0.15s;
+}
+
+.nav-link:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+
+.nav-dropdown {
+    position: relative;
+}
+
+/* botón dropdown */
+.nav-dropbtn {
+    background: transparent;
+    border: none;
+    color: #fff;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    padding: 6px 10px;
+    border-radius: 6px;
+
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    font-family: "VCR";
+}
+
+.nav-dropbtn:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+/* =========================
+   CONTENIDO DROPDOWN
+========================= */
+
+.nav-dropdown-content {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+
+    min-width: 160px;
+
+    background: rgba(0,0,0,0.9);
+    border: 2px solid rgb(160,160,160);
+    border-radius: 8px;
+
+    padding: 8px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    opacity: 0;
+    transform: translateY(-10px) scale(0.95);
+    pointer-events: none;
+
+    transition: all 0.18s ease;
+}
+
+/* abierto */
+.nav-dropdown.open .nav-dropdown-content {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+}
+
+/* links internos */
+.nav-dropdown-content a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+
+    padding: 6px 8px;
+    border-radius: 4px;
+
+    transition: background 0.15s;
+}
+
+.nav-dropdown-content a:hover {
+    background: rgba(255,255,255,0.15);
+}
